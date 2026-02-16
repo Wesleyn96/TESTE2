@@ -1,0 +1,136 @@
+<?php
+// Configurações da Imobiliária
+$nomeEmpresa = "EXON IMÓVEIS";
+$whatsappNum = "5541999999999"; // Substitua pelo seu número
+$mensagemWpp = urlencode("Olá! Gostaria de solicitar uma avaliação do meu imóvel com a EXON IMÓVEIS.");
+$linkWpp = "https://wa.me/{$whatsappNum}?text={$mensagemWpp}";
+?>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Imóveis | <?php echo $nomeEmpresa; ?></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-orange: #FF6600;
+            --dark-bg: #121212;
+            --card-bg: #1E1E1E;
+        }
+        body { background-color: var(--dark-bg); color: white; font-family: 'Inter', sans-serif; }
+        .text-orange { color: var(--primary-orange); }
+        .bg-orange { background-color: var(--primary-orange); }
+        .border-orange { border-color: var(--primary-orange); }
+        .btn-hover:hover { filter: brightness(1.1); transform: translateY(-2px); transition: all 0.3s; }
+    </style>
+</head>
+<body>
+
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="text-2xl font-bold tracking-tighter">
+            <span class="text-orange">EXON</span> IMÓVEIS
+        </div>
+        <a href="<?php echo $linkWpp; ?>" class="hidden md:block border border-orange text-orange px-6 py-2 rounded-full font-bold btn-hover">
+            Falar com Especialista
+        </a>
+    </nav>
+
+    <section class="relative py-16 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 mb-10 md:mb-0">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                Você está perdendo dinheiro com uma <span class="text-orange">avaliação imprecisa?</span>
+            </h1>
+            <p class="text-gray-400 text-lg mb-8">
+                Descubra o valor real de mercado do seu imóvel ou terreno com quem é autoridade em Curitiba e região.
+            </p>
+            <a href="<?php echo $linkWpp; ?>" class="bg-orange text-white px-8 py-4 rounded-lg text-xl font-bold uppercase shadow-lg btn-hover inline-block">
+                Quero uma Avaliação Gratuita
+            </a>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+            <div class="relative w-full max-w-md aspect-video bg-zinc-800 rounded-xl overflow-hidden border border-zinc-700 shadow-2xl flex items-center justify-center">
+                 <i class="fa-solid fa-house-circle-check text-6xl text-orange opacity-50"></i>
+                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                 <p class="absolute bottom-4 left-4 font-bold uppercase tracking-widest text-sm text-orange">Especialistas em Laudos</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-zinc-900 py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center mb-12">
+            <h2 class="text-3xl font-bold">Se você se identifica com estas situações, <span class="text-orange">você está no lugar certo:</span></h2>
+        </div>
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-8 bg-zinc-800 rounded-xl border-l-4 border-orange">
+                <i class="fa-solid fa-circle-question text-orange text-3xl mb-4"></i>
+                <h3 class="font-bold text-xl mb-2">Não sabe quanto pedir?</h3>
+                <p class="text-gray-400">Evite deixar seu imóvel parado por meses por causa de um preço fora da realidade do mercado.</p>
+            </div>
+            <div class="p-8 bg-zinc-800 rounded-xl border-l-4 border-orange">
+                <i class="fa-solid fa-triangle-exclamation text-orange text-3xl mb-4"></i>
+                <h3 class="font-bold text-xl mb-2">Medo de aceitar proposta baixa?</h3>
+                <p class="text-gray-400">Garanta que você receba cada centavo que seu terreno ou casa realmente vale.</p>
+            </div>
+            <div class="p-8 bg-zinc-800 rounded-xl border-l-4 border-orange">
+                <i class="fa-solid fa-file-signature text-orange text-3xl mb-4"></i>
+                <h3 class="font-bold text-xl mb-2">Burocracia Insegura?</h3>
+                <p class="text-gray-400">Nossos laudos técnicos trazem a segurança jurídica que você precisa para vender ou alugar.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-16">Este serviço é <span class="text-orange">para você que:</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="flex items-start space-x-4">
+                <div class="bg-orange p-3 rounded-lg"><i class="fa-solid fa-user-tie text-white"></i></div>
+                <div>
+                    <h4 class="font-bold text-xl">Proprietários de Imóveis</h4>
+                    <p class="text-gray-400 font-light">Deseja vender ou alugar sua casa ou apartamento com agilidade.</p>
+                </div>
+            </div>
+            <div class="flex items-start space-x-4">
+                <div class="bg-orange p-3 rounded-lg"><i class="fa-solid fa-mountain-sun text-white"></i></div>
+                <div>
+                    <h4 class="font-bold text-xl">Donos de Terrenos</h4>
+                    <p class="text-gray-400 font-light">Precisa de uma análise técnica de viabilidade e valor de mercado.</p>
+                </div>
+            </div>
+            <div class="flex items-start space-x-4">
+                <div class="bg-orange p-3 rounded-lg"><i class="fa-solid fa-gavel text-white"></i></div>
+                <div>
+                    <h4 class="font-bold text-xl">Processos Jurídicos / Inventários</h4>
+                    <p class="text-gray-400 font-light">Necessita de um laudo de avaliação oficial para partilhas ou ações judiciais.</p>
+                </div>
+            </div>
+            <div class="flex items-start space-x-4">
+                <div class="bg-orange p-3 rounded-lg"><i class="fa-solid fa-chart-line text-white"></i></div>
+                <div>
+                    <h4 class="font-bold text-xl">Investidores</h4>
+                    <p class="text-gray-400 font-light">Busca identificar oportunidades de compra abaixo do valor de mercado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-orange py-16 px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-6 uppercase">A sua virada de chave começa agora!</h2>
+        <p class="text-white/90 mb-10 text-lg">Clique no botão abaixo e fale agora com um avaliador certificado da EXON IMÓVEIS.</p>
+        <a href="<?php echo $linkWpp; ?>" class="bg-black text-white px-10 py-5 rounded-full text-2xl font-bold uppercase shadow-2xl btn-hover inline-flex items-center space-x-3">
+            <i class="fa-brands fa-whatsapp text-3xl"></i>
+            <span>Solicitar Avaliação via WhatsApp</span>
+        </a>
+    </section>
+
+    <footer class="bg-black py-10 px-6 text-center border-t border-zinc-800">
+        <div class="text-xl font-bold mb-4">
+            <span class="text-orange">EXON</span> IMÓVEIS
+        </div>
+        <p class="text-gray-500 text-sm">© <?php echo date('Y'); ?> - Todos os direitos reservados.</p>
+        <p class="text-gray-600 text-xs mt-2 italic">Aprenda com quem é Referência no Mercado.</p>
+    </footer>
+
+</body>
+</html>
